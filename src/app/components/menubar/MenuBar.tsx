@@ -13,6 +13,13 @@ function MenuBar() {
         <li>
           <Link href={"/blogs"}>Blogs</Link>
         </li>
+         <li>
+          <Link href={"#"}>Skills</Link>
+        </li>
+         <li>
+          <Link href={"#"}>Contact</Link>
+        </li>
+        
       </ul>
     </div>
   )
